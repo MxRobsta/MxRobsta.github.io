@@ -1,1 +1,225 @@
-Hello World
+<!DOCTYPE html>
+<html>
+<head>
+<title>Robbie Sutherland</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel='stylesheet' href='https://fonts.googleapis.com/css?family=Slabo'>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+html,body,h1,h2,h3,h4,h5,h6 {font-family: "Slabo", sans-serif}
+</style>
+<!--script to show the abstact-->
+  <script>
+    function toggleAbstract(num) {
+      var x = document.getElementById("abstract" + num);
+      if (x.style.display === "none") {
+        x.style.display = "block";
+        // change the text of the button to hide
+        document.getElementsByTagName("button")[num - 1].innerHTML = "Hide Abstract";
+      } else {
+        x.style.display = "none";
+        // change the text of the button to show
+        document.getElementsByTagName("button")[num - 1].innerHTML = "Show Abstract";
+      }
+    }
+  </script>
+</head>
+<body class="w3-light">
+
+<!-- Page Container -->
+<div class="w3-content w3-margin-top" style="max-width:1400px;">
+
+  <!-- The Grid -->
+  <div class="w3-row-padding">
+  
+    <!-- Left Column -->
+    <div class="w3-third">
+    
+      <div class="w3-white w3-text w3-card-4">
+        <div class="w3-display-container">
+          <img src="/assets/profile_pic.jpeg" style="width:100%" alt="Avatar">
+          <div class="w3-display-bottomleft w3-container w3-text-white">
+            <h2>Robbie Sutherland</h2>
+          </div>
+        </div>
+        <div class="w3-container">
+          <p><i class="fa fa-briefcase fa-fw w3-margin-right w3-large w3-text-blue"></i>PhD Candidate at the University of Sheffield</p>
+          <p><i class="fa fa-home fa-fw w3-margin-right w3-large w3-text-blue"></i>Sheffield, UK</p>
+          <p><i class="fa fa-envelope fa-fw w3-margin-right w3-large w3-text-blue"></i>rwhsutherland@sheffield.ac.uk</p>
+          <hr>
+
+          <p class="w3-large"><b><i class="fa fa-asterisk fa-fw w3-margin-right w3-text-blue"></i>Skills</b></p>
+          <ul>
+            <li>Python</li>
+            <ul>
+                <li>PyTorch</li>
+                <li>NumPy</li>
+                <li>Pandas</li>
+                <li>SciKit Learn</li>
+            </ul>
+            <li>Bash scripting</li>
+            <li>C#</li>
+            <li>Excel</li>
+            <li>LaTeX</li>
+          </ul> 
+          <br>
+        </div>
+      </div><br>
+
+    <!-- End Left Column -->
+    </div>
+
+    <!-- Right Column -->
+    <div class="w3-twothird">
+    
+      <!-- About Me -->
+      <div class="w3-container w3-card w3-white w3-margin-bottom">
+        <h2 class="w3-text w3-padding-16"><i class="fa fa-user fa-fw w3-margin-right w3-xxlarge w3-text-blue"></i>About Me</h2>
+        <div class="w3-container">
+          <p>I am a PhD student in the <a href="https://sheffield.ac.uk/cs/research/groups/spandh">Speech and Hearing Research Group</a> and <a href="https://slt-cdt.sheffield.ac.uk/home">CDT for Speech and Language Technologies</a> at the <a href="https://sheffield.ac.uk/">University of Sheffield</a>. The main focus of my research is on using machine learning for hearing aid technology.</p>
+          <p>I hold an MMath in Mathematics from the University of Sheffield, and am due to complete my PhD in Computer Science at the University of Sheffield in November 2026.</p>
+          <p>My main research interests are:</p>
+          <ul>
+            <li>Speech enhancement/denoising</li>
+            <li>Source separation/target speaker extraction</li>
+            <li>Speech intelligibility assessment and prediction</li>
+            <li>Speech foundational models</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Research Activities -->
+      <div class="w3-container w3-card w3-white w3-margin-bottom">
+        <h2 class="w3-text w3-padding-16"><i class="fa fa-suitcase fa-fw w3-margin-right w3-xxlarge w3-text-blue"></i>Research Activities</h2>
+        <!--- CHiME -->
+        <div class="w3-container">
+          <h3 class="w3-opacity"><b>CHiME-9 ECHI</b></h3>
+          <p>I am currently co-organising the <a href="https://www.chimechallenge.org/current/task2/index">CHiME-9 ECHI Challenge</a> for <b>E</b>nhancing <b>C</b>onversations for the <strong>H</strong>earing <b>I</b>mpaired. Pariticipants must use audio signals from hearing aids or Project Aria glasses to remove background noise, while preserving the speech of the conversation partners.</p>
+          <ul>
+            <li><a target="_blank"
+                href="https://colab.research.google.com/github/CHiME9-ECHI/CHiME9-ECHI/blob/main/Quickstart.ipynb">
+                <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>  Quickstart</li>
+            <li><a href="https://huggingface.co/datasets/CHiME9-ECHI/CHiME9-ECHI" target="_blank">
+                <img src="https://huggingface.co/datasets/huggingface/badges/resolve/main/dataset-on-hf-md.svg" 
+                    alt="Download the data" 
+                    style="height: 40;"/></a>  Download the data</li>
+            <li><a href="https://github.com/CHiME9-ECHI/CHiME9-ECHI">
+                <img src="https://github.githubassets.com/favicons/favicon.png" 
+                    alt="GitHub" 
+                    width="24" 
+                    height="24"
+                    style="vertical-align: middle;">
+                CHiME9-ECHI</a>  Check out the baseline</li>
+          </ul>
+        <!-- End CHiME -->
+        </div>
+        
+        <!-- Publications -->
+        <div class="w3-container">
+          <h3 class="w3-opacity"><b>Publications</b></h3>
+          <!-- SSSR in Loss Functions -->
+          <div class="w3-container">
+            <h4 class="w3-opacity" style="margin-bottom: 0px;">
+              <b>SSSR In Loss Functions For Hearing Aid Speech Enhancement</b><br>
+            </h4>
+            <h5 class="w3-opacity" style="margin-top: 0px;">
+              <a href="https://ieeexplore.ieee.org/document/10714933">EUSIPCO 2024</a><br>
+              <i><u>Robert Sutherland</u>, George Close, Thomas Hain, Stefan Goetze and Jon Barker</i>
+            </h5>
+            <button onclick="toggleAbstract(1)">Show Abstract</button>
+            <div id="abstract1" style="display: none;">
+              <i>Abstract</i>: Machine learning techniques are an active area of research for speech enhancement for
+              hearing aids, with one particular focus on improving the intelligibility of a noisy speech signal.
+              Recent work has shown that feature encodings from self-supervised speech representation models can
+              effectively capture speech intelligibility. In this work, it is shown that the distance between
+              self-supervised speech representations of clean and noisy speech correlates more strongly with human
+              intelligibility ratings than other signal-based metrics. Experiments show that training a speech
+              enhancement model using this distance as part of a loss function improves the performance over using an
+              SNR-based loss function, demonstrated by an increase in HASPI, STOI, PESQ and SI-SNR scores. This method
+              takes inference of a high parameter count model only at training time, meaning the speech enhancement
+              model can remain smaller, as is required for hearing aids.
+            </div> 
+          <!-- End SSSR -->
+          </div>
+        <hr>
+        <!-- CPC2 -->
+          <div class="w3-container" style="margin-bottom: 20px;">
+            <h4 class="w3-opacity" style="margin-bottom: 0px;">
+              <b>Non-Intrusive Speech Intelligibility Prediction for Hearing-Impaired Users using Intermediate ASR
+                  Features and Human Memory Models</b><br>
+            </h4>
+            <h5 class="w3-opacity" style="margin-top: 0px;">
+              <a target="_blank" href="https://claritychallenge.org/clarity2023-workshop/papers/CPC2_E002_report.pdf">Techincal Report</a> | 
+              <a target="_blank" href="https://arxiv.org/abs/2401.13611"> arXiv </a> | 
+              <a target="_blank" href=https://ieeexplore.ieee.org/document/10447597/authors">ICASSP 2024</a>
+              <br>
+              <i>Rhiannon Mogridge, George Close, <u>Robert Sutherland</u>, Thomas Hain, Jon Barker, Stefan Goetze, Anton Ragni</i>
+              <br>
+              <b>🏆 2nd Place in <a target="_blank" href="https://claritychallenge.org/clarity2023-workshop/results.html"> Clarity Prediction Challenge2 </a></b><br>
+            </h5>
+            <button onclick="toggleAbstract(1)">Show Abstract</button>
+            <div id="abstract1" style="display: none;">
+              <i>Abstract</i>: Machine learning techniques are an active area of research for speech enhancement for
+              hearing aids, with one particular focus on improving the intelligibility of a noisy speech signal.
+              Recent work has shown that feature encodings from self-supervised speech representation models can
+              effectively capture speech intelligibility. In this work, it is shown that the distance between
+              self-supervised speech representations of clean and noisy speech correlates more strongly with human
+              intelligibility ratings than other signal-based metrics. Experiments show that training a speech
+              enhancement model using this distance as part of a loss function improves the performance over using an
+              SNR-based loss function, demonstrated by an increase in HASPI, STOI, PESQ and SI-SNR scores. This method
+              takes inference of a high parameter count model only at training time, meaning the speech enhancement
+              model can remain smaller, as is required for hearing aids.
+            </div> 
+          <!-- End CPC2 -->
+          </div>
+        <!-- End Publications -->
+        </div>
+      </div>
+    
+      <!-- Work Exp and Education -->
+      <div class="w3-container w3-card w3-white w3-margin-bottom">
+        <h2 class="w3-text w3-padding-16"><i class="fa fa-suitcase fa-fw w3-margin-right w3-xxlarge w3-text-blue"></i>Work Experience and Education</h2>
+        <div class="w3-container">
+          <h5 class="w3-opacity"><b>PhD, University of Sheffield</b></h5>
+          <h6 class="w3-text-blue"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Sept 2022 - <span class="w3-tag w3-blue w3-round">Current</span></h6>
+          <p>Research focusing on how machine learning can be used to improve hearing aids. Key points are on enhancing speech during conversations in noisy environments, and predicting the intelligibilty and quality of speech.</p>
+          <hr>
+        </div>
+        <div class="w3-container">
+          <h5 class="w3-opacity"><b>Mathematician, Crucible Gaming</b></h5>
+          <h6 class="w3-text-blue"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Nov 2019 - Aug 2022</h6>
+          <p>Developing mathematical models for backend development. Gained extensive experience using Python, C# and Excel.</p>
+          <hr>
+        </div>
+        <div class="w3-container">
+          <h5 class="w3-opacity"><b>Master of Mathematics, University of Sheffield</b></h5>
+          <h6 class="w3-text-blue"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Jun 2010 - Mar 2012</h6>
+          <p>Keen interest in combinatorics and topology. Master's this on the Ammann A2 Aperiodic Tiling.</p>
+          <br>
+        </div>
+      </div>
+
+    <!-- End Right Column -->
+    </div>
+    
+  <!-- End Grid -->
+  </div>
+  
+  <!-- End Page Container -->
+</div>
+
+<footer class="w3-container w3-blue w3-center w3-margin-top">
+  <!-- <p>Find me on social media.</p>
+  <i class="fa fa-facebook-official w3-hover-opacity"></i>
+  <i class="fa fa-instagram w3-hover-opacity"></i>
+  <i class="fa fa-snapchat w3-hover-opacity"></i>
+  <i class="fa fa-pinterest-p w3-hover-opacity"></i>
+  <i class="fa fa-twitter w3-hover-opacity"></i>
+  <i class="fa fa-linkedin w3-hover-opacity"></i> -->
+  <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank">w3.css</a></p>
+</footer>
+
+</body>
+</html>
