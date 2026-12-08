@@ -57,6 +57,7 @@ html,body,h1,h2,h3,h4,h5,h6 {font-family: "Slabo", sans-serif}
                 <li>PyTorch</li>
                 <li>NumPy</li>
                 <li>Pandas</li>
+                <li>HuggingFace</li>
                 <li>SciKit Learn</li>
             </ul>
             <li>Bash scripting</li>
@@ -95,8 +96,8 @@ html,body,h1,h2,h3,h4,h5,h6 {font-family: "Slabo", sans-serif}
         <h2 class="w3-text w3-padding-16"><i class="fa fa-suitcase fa-fw w3-margin-right w3-xxlarge w3-text-blue"></i>Research Activities</h2>
         <!--- CHiME -->
         <div class="w3-container">
-          <h3 class="w3-opacity"><b>CHiME-9 ECHI</b></h3>
-          <p>I am currently co-organising the <a href="https://www.chimechallenge.org/current/task2/index">CHiME-9 ECHI Challenge</a> for <b>E</b>nhancing <b>C</b>onversations for the <strong>H</strong>earing <b>I</b>mpaired. Pariticipants must use audio signals from hearing aids or Project Aria glasses to remove background noise, while preserving the speech of the conversation partners.</p>
+          <h3 class="w3-opacity"><b>CHiME-9 ECHI, Co-organiser</b></h3>
+          <p>I co-organised the <a href="https://www.chimechallenge.org/challenges/chime9/task2/index">CHiME-9 ECHI Challenge</a> for <b>E</b>nhancing <b>C</b>onversations for the <strong>H</strong>earing <b>I</b>mpaired. Pariticipants must use audio signals from hearing aids or Project Aria glasses to remove background noise, while preserving the speech of the conversation partners.</p>
           <ul>
             <li><a target="_blank"
                 href="https://colab.research.google.com/github/CHiME9-ECHI/CHiME9-ECHI/blob/main/Quickstart.ipynb">
@@ -112,6 +113,9 @@ html,body,h1,h2,h3,h4,h5,h6 {font-family: "Slabo", sans-serif}
                     height="24"
                     style="vertical-align: middle;">
                 CHiME9-ECHI</a>  Check out the baseline</li>
+            <li>
+                <a href="https://www.chimechallenge.org/challenges/chime9/task2/results"> View the results</a>
+            </li>
           </ul>
         <!-- End CHiME -->
         </div>
@@ -119,6 +123,53 @@ html,body,h1,h2,h3,h4,h5,h6 {font-family: "Slabo", sans-serif}
         <!-- Publications -->
         <div class="w3-container">
           <h3 class="w3-opacity"><b>Publications</b></h3>
+          <!-- Challenges of Multi-Speaker Extraction -->
+          <div class="w3-container">
+            <h4 class="w3-opacity" style="margin-bottom: 0px;">
+              <b>Challenges of Multi-Speaker Extraction for Real Conversational Speech Enhancement</b><br>
+            </h4>
+            <h5 class="w3-opacity" style="margin-top: 0px;">
+              <a href="https://arxiv.org/abs/2609.25948">IWAENC 2026</a><br>
+              <i><u>Robert Sutherland</u>, Stefan Goetze and Jon Barker</i>
+            </h5>
+            <button onclick="toggleAbstract(2)">Show Abstract</button>
+            <div id="abstract2" style="display: none;">
+              <i>Abstract</i>: Target-speaker and multi-speaker extraction models are typically trained and evaluated on simulated datasets featuring balanced target speech and closely matched enrolment recordings. In real multi-party conversations, however, speakers frequently remain silent for extended periods and enrolment samples often differ significantly from conversational speech. This paper introduces a novel loss function designed to counteract the effects of prolonged silence during training—yielding improvements in both STOI and frequency-weighted segmental SNR—and investigates how mismatches between enrolment and target speech affect system performance.
+            </div> 
+          <!-- End Challenges of Multi-Speaker Extraction -->
+          </div>
+
+          <!-- CHiME-9 ECHI Challenge -->
+          <div class="w3-container">
+            <h4 class="w3-opacity" style="margin-bottom: 0px;">
+              <b>CHiME-9 ECHI: A Machine Learning Challenge for Enhancing Conversations to Address Hearing Impairment</b><br>
+            </h4>
+            <h5 class="w3-opacity" style="margin-top: 0px;">
+              <a href="https://arxiv.org/abs/2609.26306">IWAENC 2026</a><br>
+              <i><u>Robert Sutherland</u>, Thomas Kuebert, Marko Lugger, Stefan Petrausch, Ewen B. Petersen, Jorge A. Ortiz, Stefan Goetze and Jon Barker</i>
+            </h5>
+            <button onclick="toggleAbstract(3)">Show Abstract</button>
+            <div id="abstract3" style="display: none;">
+              <i>Abstract</i>: This paper outlines the task design, baseline system, and evaluation results of the CHiME-9 challenge for Enhancing Conversations to address Hearing Impairment (ECHI). Using multi-channel recordings from both smart glasses and hearing aids during noisy, four-party conversations, the challenge tasks participants with isolating conversation partners while suppressing background noise and the device wearer's own voice. The findings highlight promising neural architectures for improving speech intelligibility in real-world social environments.
+            </div> 
+          <!-- End CHiME-9 ECHI Challenge -->
+          </div>
+
+          <!-- Descriptor: CHiME-9 ECHI -->
+          <div class="w3-container">
+            <h4 class="w3-opacity" style="margin-bottom: 0px;">
+              <b>Descriptor: Enhancing Conversations for the Hearing Impaired in the 9th Computational Hearing in Multisource Environments Challenge (CHiME9 ECHI)</b><br>
+            </h4>
+            <h5 class="w3-opacity" style="margin-top: 0px;">
+              <a href="https://doi.org/10.1109/IEEEDATA.2025.3647612">IEEE Data Descriptions (2025/2026)</a><br>
+              <i><u>Robert Sutherland</u>, Jason Clarke, H. Elghazaly, Thomas Kuebert, Marko Lugger, Stefan Petrausch, Ewen B. Petersen, Stefan Goetze and Jon Barker</i>
+            </h5>
+            <button onclick="toggleAbstract(4)">Show Abstract</button>
+            <div id="abstract4" style="display: none;">
+              <i>Abstract</i>: To address the scarcity of realistic datasets for conversational speech enhancement, this work introduces the CHiME-9 ECHI dataset. Recorded across 48 sessions with 190 participants, the corpus provides 29 hours of multi-channel audio and motion-tracking data capturing four-party conversations in noisy, cafeteria-style acoustics. By offering synchronized recordings from hearing aids, smart glasses, and close-talk reference microphones, the dataset supports both training and benchmarking of assistive listening algorithms.
+            </div> 
+          <!-- End Descriptor: CHiME-9 ECHI -->
+          </div>
           <!-- SSSR in Loss Functions -->
           <div class="w3-container">
             <h4 class="w3-opacity" style="margin-bottom: 0px;">
